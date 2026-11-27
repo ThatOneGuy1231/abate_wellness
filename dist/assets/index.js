@@ -1486,9 +1486,9 @@ body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-ser
 .mp-admin-picker { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
 .mp-admin-label  { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .mp-viewing-btn {
-  background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 0;
   color: var(--text); font-size: 13px; font-weight: 600; min-width: 170px;
-  padding: 7px 12px; justify-content: space-between; border-bottom: 1px solid var(--line);
+  padding: 7px 12px; justify-content: space-between;
 }
 .mp-viewing-btn:hover { border-color: var(--orange); color: var(--text); }
 .mp-viewing-wrap.open .mp-viewing-btn { border-color: var(--orange); }
